@@ -1,0 +1,142 @@
+html { 
+	scroll-behavior: smooth; 
+	scroll-padding-top: 48px;
+}
+
+:root {
+	--blue: #0d99bf;
+	--header-grey: #212121;
+	--off-white: #f2f0f0;
+	--grey: #949494;
+}
+/* override mobile nav button color */
+.navbar-toggler {
+	color: black;
+}
+
+h1, h2, h3, h5, a {
+	font-family: 'Roboto', sans-serif;
+}
+
+section#showcase {
+	display: flex;
+	margin: 60px 0px 0px 0px;
+	background-image: url("../images/showcase-image-800px.jpg");
+	min-height: 100vh;
+	background-size: cover;
+	background-position: center;
+}
+
+section#showcase h1 {
+	font-size: 5vh;
+	color: white;
+	text-shadow: 0px 0px 20px #444;
+}
+
+section#showcase h2 {
+	font-size: 7vh;
+	color: white;
+	text-shadow: 0px 0px 20px #444;
+}
+
+div.skills {
+	min-height: 50vh;
+}
+
+section#skills {
+	min-height: 75vh;
+}
+
+section#portfolio {
+	background-color: var(--off-white);
+}
+
+section#cv {
+	background-color: var(--off-white);
+}
+
+/* about section line */
+.line {
+	position: relative;
+}
+
+.line::before {
+	content: ' ';
+	width: 1px;
+	background-color: black;
+	height: 100%;
+	position: absolute;
+	box-sizing: border-box;
+	z-index: -1;
+}
+
+section#about div.row {
+	height: 40vh;
+}
+
+section#about {
+	min-height: 200vh;
+}
+
+section#about img {
+	max-width: 30vw;
+	max-height: 30vw;
+}
+
+div#cv-left div.row img {
+	max-width: 40vw;
+}
+
+.white {
+	color: white;
+}
+
+.blue {
+	color: var(--blue);
+}
+
+textarea#message-field {
+	min-height: 206px;
+	width: 100%;
+}
+
+section#contact {
+	background-image: url("../images/contact-bg-800px.jpg");
+	background-size: cover;
+	background-position: center;
+}
+
+/* class for all section titles */
+.title {
+	font-size: 4vh;
+}
+
+/* class for all section descriptions */
+.title-paragraph {
+	font-size: 25px;
+	font-style: italic;
+}
+
+.fa-solid {
+	color: var(--blue);
+}
+/* override mobile navbar button */
+button.navbar-toggler {
+	background-color: var(--blue);
+}
+
+/* media queries */
+@media (min-width: 824px) {
+	div#cv-left div.row img { max-width: 25vw; }
+	section#about img { width: 175px; height: 175px; }
+}
+
+@media (min-width: 600px) {
+	section#showcase { background-image: url("../images/showcase-image-1000px.jpg"); }
+	section#contact { background-image: url("../images/contact-bg-1000px.jpg"); }
+}
+
+@media (min-width: 1001px) {
+	section#showcase { background-image: url("../images/showcase-image-fullsize.jpg"); }
+	section#contact { background-image: url("../images/contact-bg-fullsize.jpg"); }
+}
